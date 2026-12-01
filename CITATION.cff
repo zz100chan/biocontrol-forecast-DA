@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "From research to operation: biocontrol forecasting with data assimilation"
+authors:
+  - family-names: Chan
+    given-names: Kin Ho
+type: software
+license:
+  - MIT
+  - CC-BY-4.0
